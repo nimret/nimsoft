@@ -62,7 +62,7 @@
 
                 <h2>The alert is not the end of the bill</h2>
 
-                <p>The lesson that stuck with me came after the alert. It took roughly another hour to trace the loop, confirm what was safe to turn off, then shut the services down. The meter kept running that whole time.</p>
+                <p>The lesson that stuck with me came after the alert. The project belonged to a team in India at another subsidiary of our parent company, and it was after 2 a.m. there. Nobody who knew the code was awake to explain it. It took close to an hour just to trace where the charges were coming from and work out who could act. By then the burn rate was high enough that I made the call to forcibly shut down every service involved rather than wait for the owners. The meter ran the entire time.</p>
 
                 <p>Budget and anomaly alerts report spend that has already happened, and the cost data behind them can lag by hours. Whatever runs between the alert and a confirmed fix still lands on the invoice.</p>
 
@@ -73,6 +73,7 @@
                     <li><strong>Hard limits where the platform offers them.</strong> Set maximum instances on Cloud Run and Cloud Run functions, plus daily BigQuery query quotas per project and per user.</li>
                     <li><strong>Separate projects for experiments.</strong> Give each one its own budget with tight thresholds, wired to an automated response that disables billing or scales services to zero.</li>
                     <li><strong>Daily cost visibility.</strong> Report spend by project and service each day so someone sees the curve bend long before the monthly invoice arrives.</li>
+                    <li><strong>An owner on call for every project.</strong> Experiments run around the clock even when their teams don’t, so someone awake needs the access and authority to shut them off.</li>
                     <li><strong>Design reviews that look for loops.</strong> Any service that consumes from a topic and publishes to it deserves a second look before it ships.</li>
                 </ul>
 
